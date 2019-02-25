@@ -46,4 +46,6 @@ Because the TimeTracker is primarily a personal project it is targeted at my own
 
 
 ## Detailed Design
+![Design Doc image](https://user-images.githubusercontent.com/12135433/53349538-ff38da80-3925-11e9-8f18-d26eaaea565e.png)
+
 Work in Progress
