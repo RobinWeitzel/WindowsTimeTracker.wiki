@@ -4,6 +4,7 @@
 ___
 ## Nomenclature
 * Activity: the objective that should be tracked. A project or task (i.e. work, study of a special course)
+* Window: the title of an application-window. This usually has the format of <description> - <program name>.
 
 ## Objective
 Create an application allowing users to track on which project they are working by "smartly" asking them at the right time.
@@ -46,6 +47,18 @@ Because the TimeTracker is primarily a personal project it is targeted at my own
 
 
 ## Detailed Design
+The TimeTracker is a WPF-application written in C#.
+This makes it easy to listen to OS-level events (like when a new application is opened) and easy to deploy to windows machines.
+The below graphic depicts the application logic.
+
 ![Design Doc image](https://user-images.githubusercontent.com/12135433/53349538-ff38da80-3925-11e9-8f18-d26eaaea565e.png)
 
-Work in Progress
+Most of the logic is handled by the ASDL.
+It coordinates and facilitates communication between different components.
+On application startup, the application creates the ASDL.
+From there, all other components are initialized.
+In addition, a number of helper classes exist which are not depicted because they are not relevant to the logic flow.
+
+The below table describes each element in more detail.
+
+Work in progress
