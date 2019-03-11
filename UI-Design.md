@@ -1,6 +1,6 @@
 # UI Design for TimeTracker
 
-So far, the design has undergone 1 major revision.
+So far, the design has undergone one major revision.
 Initially, every GUI was developed using WPF components.
 At the end of December 2018, the UI for data visualization was switched to HTML.
 
